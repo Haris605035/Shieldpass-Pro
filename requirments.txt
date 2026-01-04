@@ -1,0 +1,5 @@
+gradio
+cryptography
+pandas
+requests
+reportlab
